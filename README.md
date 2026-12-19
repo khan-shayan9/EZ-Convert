@@ -23,7 +23,7 @@ Right-click a file → **Convert to** → pick a format. The new file appears ne
 | Images (PNG, JPG, WEBP, BMP, GIF, ICO, TIFF) | PNG, JPG, WEBP, BMP, ICO, PDF |
 
 - **Formatting is kept:** Headings, bold, italic, lists, tables, code blocks and links.
-- **Markdown → PDF output:** Looks like GitHub's rendering, with bordered tables and clean headings.
+- **Markdown → PDF output:** A formal report layout in blue. `# Title` is centered and the paragraph after it becomes a subtitle. `## Section` headings sit on a light-blue bar, and `### Question` headings get a thin rule. Tables are compact, and a section starts a new page only when the current page is nearly full.
 - **Nothing is overwritten:** If `notes.pdf` already exists, you get `notes (1).pdf`.
 - **Multi-select works:** Select several files and convert them together. They're processed one at a time.
 - **Fully offline:** No accounts, uploads or ads.
