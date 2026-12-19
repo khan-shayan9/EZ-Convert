@@ -23,23 +23,27 @@ TXT = {".txt", ".md"}
 
 PDF_CSS = """
 @page{margin:14mm 14mm}
-body{font-family:Calibri,"Segoe UI",Arial,sans-serif;font-size:11pt;line-height:1.5;color:#222;max-width:none;margin:0;padding:0;text-align:justify;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;font-size:10.5pt;line-height:1.4;color:#111;max-width:none;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 header#title-block-header{display:none}
-h1,h2,h3,h4{font-family:"Segoe UI",Calibri,Arial,sans-serif;font-weight:600;margin:1.2em 0 .5em;page-break-after:avoid;text-align:left}
-h1{font-size:20pt;color:#1F3864;border-bottom:2px solid #2E75B6;padding-bottom:.25em}
-h2{font-size:15pt;color:#1F4E79;border-bottom:1px solid #BDD7EE;padding-bottom:.2em}
-h3{font-size:12.5pt;color:#2E75B6} h4{font-size:11pt;color:#2E75B6}
+h1,h2,h3,h4{font-weight:700;page-break-after:avoid}
+h1{font-size:16pt;color:#1F3864;text-align:center;margin:.2em 0 .3em}
+h1 + p{text-align:center;color:#44546A;margin:0 4em 1.2em}
+h2{font-size:13pt;color:#1F3864;background:#DCE6F2;padding:2px 6px;margin:1.4em 0 .6em;break-inside:avoid}
+/* invisible 60mm box under each section heading: with less room left, the heading moves to the next page */
+h2::after{content:"";display:block;height:60mm;margin-bottom:-60mm}
+h3{font-size:11.5pt;color:#1F4E79;border-bottom:1px solid #9FB6D0;padding-bottom:3px;margin:1.1em 0 .4em}
+h4{font-size:10.5pt;color:#1F4E79;margin:.9em 0 .3em}
+p{margin:.25em 0 .25em 14px}
 p,li{orphans:3;widows:3}
 code{font-family:Consolas,monospace;background:#F2F5F9;padding:.1em .35em;border-radius:3px;font-size:90%}
 pre{background:#F2F5F9;border:1px solid #D6E0EC;padding:8px 12px;border-radius:4px;overflow:auto;page-break-inside:avoid;text-align:left}
 pre code{background:none;padding:0}
 blockquote{margin:.8em 0;padding:.2em 1em;color:#44546A;background:#F2F7FC;border-left:4px solid #2E75B6}
 blockquote p{margin:.4em 0}
-table{border-collapse:collapse;width:100%;margin:1em 0;page-break-inside:auto;text-align:left}
+table{border-collapse:collapse;width:100%;margin:.4em 0 .8em;page-break-inside:auto;font-size:9pt}
 tr{page-break-inside:avoid}
-th,td{border:1px solid #BFCFE0;padding:5px 10px}
-th{background:#1F4E79;color:#fff;font-weight:600}
-tr:nth-child(even) td{background:#EEF4FA}
+th,td{border:1px solid #9FB6D0;padding:3px 6px;text-align:left}
+th{background:#DCE6F2;color:#1F3864;font-weight:700}
 hr{border:none;border-top:1px solid #BDD7EE;margin:1.5em 0}
 img{max-width:100%}
 a{color:#2E75B6;text-decoration:none}
