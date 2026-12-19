@@ -23,22 +23,26 @@ TXT = {".txt", ".md"}
 
 PDF_CSS = """
 @page{margin:14mm 14mm}
-body{font-family:"Segoe UI",Arial,sans-serif;font-size:10.5pt;line-height:1.45;color:#1f2328;max-width:none;margin:0;padding:0}
+body{font-family:Calibri,"Segoe UI",Arial,sans-serif;font-size:11pt;line-height:1.5;color:#222;max-width:none;margin:0;padding:0;text-align:justify;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 header#title-block-header{display:none}
-h1,h2{border-bottom:1px solid #d8dee4;padding-bottom:.3em}
-h1{font-size:2em} h2{font-size:1.5em} h3{font-size:1.2em}
-h1,h2,h3{margin:1.1em 0 .5em;font-weight:600;page-break-after:avoid}
-code{font-family:Consolas,monospace;background:#eff1f3;padding:.1em .35em;border-radius:4px;font-size:90%}
-pre{background:#f6f8fa;padding:8px 12px;border-radius:6px;overflow:auto;page-break-inside:avoid}
+h1,h2,h3,h4{font-family:"Segoe UI",Calibri,Arial,sans-serif;font-weight:600;margin:1.2em 0 .5em;page-break-after:avoid;text-align:left}
+h1{font-size:20pt;color:#1F3864;border-bottom:2px solid #2E75B6;padding-bottom:.25em}
+h2{font-size:15pt;color:#1F4E79;border-bottom:1px solid #BDD7EE;padding-bottom:.2em}
+h3{font-size:12.5pt;color:#2E75B6} h4{font-size:11pt;color:#2E75B6}
+p,li{orphans:3;widows:3}
+code{font-family:Consolas,monospace;background:#F2F5F9;padding:.1em .35em;border-radius:3px;font-size:90%}
+pre{background:#F2F5F9;border:1px solid #D6E0EC;padding:8px 12px;border-radius:4px;overflow:auto;page-break-inside:avoid;text-align:left}
 pre code{background:none;padding:0}
-blockquote{margin:0;padding:0 1em;color:#59636e;border-left:4px solid #d1d9e0}
-table{border-collapse:collapse;width:100%;margin:1em 0;page-break-inside:auto}
+blockquote{margin:.8em 0;padding:.2em 1em;color:#44546A;background:#F2F7FC;border-left:4px solid #2E75B6}
+blockquote p{margin:.4em 0}
+table{border-collapse:collapse;width:100%;margin:1em 0;page-break-inside:auto;text-align:left}
 tr{page-break-inside:avoid}
-th,td{border:1px solid #d1d9e0;padding:4px 12px;text-align:left}
-th{background:#f6f8fa;font-weight:600;text-align:center}
-tr:nth-child(even) td{background:#fafbfc}
+th,td{border:1px solid #BFCFE0;padding:5px 10px}
+th{background:#1F4E79;color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#EEF4FA}
+hr{border:none;border-top:1px solid #BDD7EE;margin:1.5em 0}
 img{max-width:100%}
-a{color:#0969da;text-decoration:none}
+a{color:#2E75B6;text-decoration:none}
 """
 
 CSS = """
